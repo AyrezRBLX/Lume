@@ -58,15 +58,27 @@ Clique com o botão direito num favorito da barra ou do painel para **Editar fav
 
 Use **Ctrl + Page Up** e **Ctrl + Page Down** para trocar de aba, **Ctrl + 9** para ir à última e **F6** ou **Ctrl + L** para editar o endereço.
 
-## Busca, menus e abas na 0.4.9
+## Busca, menus e abas na 0.4.10
 
 Use **Ctrl + L** e digite parte do nome ou endereço. O Lume sugere sites do histórico e favoritos e indica quando uma aba já está aberta. A parte sugerida fica selecionada. Continue digitando para substituí-la ou use **↑**, **↓** e **Enter** para escolher. **Esc** fecha a lista. As sugestões são calculadas no computador. A frequência começa a ser contada após a atualização.
 
 Clique no ícone de busca ou pressione **Alt + ↓** durante a digitação. Escolha um dos sete buscadores para essa consulta, filtre favoritos, histórico e abas ou procure uma ação. **Ctrl + Shift + A** pesquisa abas. A busca usa até 500 endereços locais recentes e os primeiros 4.096 registros do histórico importado. A lista inteira continua em **Ctrl + H**.
 
-O **escudo** abre as opções do domínio atual. Você pode pausar a proteção do site, exibir o total de bloqueios e limpar cookies e dados desse site após confirmação. A limpeza pode encerrar sua sessão. Salve alterações antes de recarregar.
+Clique no **cadeado** ou no **escudo** para ver as opções do domínio atual logo abaixo do botão escolhido. Você pode pausar a proteção do site, exibir o total de bloqueios e limpar cookies e dados desse site após confirmação. A limpeza pode encerrar sua sessão. Salve alterações antes de recarregar.
 
-Em **Menu → Inspecionar**, escolha esquerda, direita, acima, abaixo ou separado. **F12** usa a última posição escolhida. O Lume ajusta a página e acompanha a janela do DevTools do WebView2. Se não conseguir identificá-la, o inspetor permanece separado.
+## Tela cheia, temas e inspetor
+
+Pressione **F11** ou use o botão de tela cheia do vídeo. **Esc** sai da tela cheia e restaura a janela.
+
+**Menu → Configurações** abre uma aba do Lume. Digite na busca para localizar uma seção. Em **Aparência**, escolha **Sistema** para acompanhar as cores do Windows ou selecione **Escuro** ou **Claro**. A cor de destaque e as animações ficam na mesma seção.
+
+**F12** abre ou fecha o inspetor na aba atual. O padrão é à direita. Em **Menu → Inspecionar**, escolha **Esquerda**, **Direita**, **Acima**, **Abaixo** ou **Separado**. O Lume lembra sua escolha. Você também pode destacar a janela pelo botão ↗ na barra do inspetor. Se o Windows impedir a fixação, o inspetor permanece em uma janela separada.
+
+## Contas do Gmail
+
+Ao adicionar uma conta no Gmail, o Lume direciona a nova caixa de entrada para uma aba da janela em uso. As páginas de autenticação de terceiros podem usar uma janela auxiliar para devolver a resposta ao site. O Google pode solicitar uma nova verificação.
+
+No Gmail, o Lume mantém o bloqueio de requisições de rede e deixa a própria página controlar o layout. Se um site aparecer incompleto, use o escudo para testar a proteção apenas naquele domínio e recarregue a página.
 
 ## Extensões
 
