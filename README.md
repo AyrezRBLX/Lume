@@ -58,6 +58,22 @@ Clique com o botão direito num favorito da barra ou do painel para **Editar fav
 
 Use **Ctrl + Page Up** e **Ctrl + Page Down** para trocar de aba, **Ctrl + 9** para ir à última e **F6** ou **Ctrl + L** para editar o endereço.
 
+## Busca, menus e abas na 0.4.9
+
+Use **Ctrl + L** e digite parte do nome ou endereço. O Lume sugere sites do histórico e favoritos e indica quando uma aba já está aberta. A parte sugerida fica selecionada. Continue digitando para substituí-la ou use **↑**, **↓** e **Enter** para escolher. **Esc** fecha a lista. As sugestões são calculadas no computador. A frequência começa a ser contada após a atualização.
+
+Clique no ícone de busca ou pressione **Alt + ↓** durante a digitação. Escolha um dos sete buscadores para essa consulta, filtre favoritos, histórico e abas ou procure uma ação. **Ctrl + Shift + A** pesquisa abas. A busca usa até 500 endereços locais recentes e os primeiros 4.096 registros do histórico importado. A lista inteira continua em **Ctrl + H**.
+
+O **escudo** abre as opções do domínio atual. Você pode pausar a proteção do site, exibir o total de bloqueios e limpar cookies e dados desse site após confirmação. A limpeza pode encerrar sua sessão. Salve alterações antes de recarregar.
+
+Em **Menu → Inspecionar**, escolha esquerda, direita, acima, abaixo ou separado. **F12** usa a última posição escolhida. O Lume ajusta a página e acompanha a janela do DevTools do WebView2. Se não conseguir identificá-la, o inspetor permanece separado.
+
+## Extensões
+
+Em **Menu → Extensões → Adicionar extensão**, escolha o arquivo `manifest.json` de uma extensão Chromium Manifest V3 já descompactada. Confira as permissões e os sites antes de autorizar. Extensões podem ler e alterar o conteúdo das páginas permitidas. Use somente fontes confiáveis.
+
+Mantenha a pasta original no mesmo local, sem alterar seu conteúdo. Recarregue as páginas depois de ativar, desativar ou remover uma extensão. A remoção preserva a pasta. A compatibilidade depende das APIs do [WebView2](https://learn.microsoft.com/en-us/microsoft-edge/webview2/reference/win32/icorewebview2profile7). A instalação direta pelas lojas, arquivos CRX ou XPI e os menus personalizados de extensões na barra ficam fora desta versão.
+
 ## Navegador padrão no Windows
 
 Na edição instalada pelo GitHub a partir da 0.4.8, o Lume pergunta ao iniciar se você quer usá-lo para abrir links. Clique em **Definir como padrão** e confirme em **Definir padrão** na página do Lume Browser no Windows. Se o Windows abrir a lista de **Aplicativos padrão**, escolha **Lume Browser**. Ao voltar, o Lume verifica se ficou responsável pelos links HTTP e HTTPS. [Como o Windows confirma a escolha](https://learn.microsoft.com/en-us/windows/apps/develop/windows-integration/default-apps-platform)
