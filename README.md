@@ -58,6 +58,26 @@ Clique com o botão direito num favorito da barra ou do painel para **Editar fav
 
 Use **Ctrl + Page Up** e **Ctrl + Page Down** para trocar de aba, **Ctrl + 9** para ir à última e **F6** ou **Ctrl + L** para editar o endereço.
 
+## Proteção contra anúncios e rastreadores
+
+Na edição do GitHub a partir da 0.4.7, o **escudo** na barra de endereço mostra quantas requisições o Lume bloqueou na página atual. A proteção vem ativada e é gratuita. Se uma página não funcionar, desative **Proteger este site** e clique em **Recarregar site**. A exceção vale para o domínio exibido e fica salva no perfil. Salve suas edições antes de recarregar.
+
+O Lume filtra pedidos das páginas, aplica regras visuais compatíveis e bloqueia chamadas a alguns serviços de consulta de IP feitas por outros sites. Os contadores medem pedidos de rede, não elementos ocultos. O site visitado e os serviços permitidos ainda podem ver o IP da conexão. Alguns anúncios, inclusive os incorporados ao próprio vídeo, podem continuar aparecendo.
+
+Os filtros funcionam localmente e são atualizados com novas versões do navegador. O Lume usa [adblock-rust](https://github.com/brave/adblock-rust) e compila [EasyList e EasyPrivacy](https://easylist.to/) de The EasyList authors, sob [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). O instalador inclui as listas de origem e os avisos na pasta `Filtros`.
+
+## Abas e memória
+
+Em **Menu → Desempenho**, escolha o modo e ajuste **Pré-carregar abas ao restaurar**. O Lume abre primeiro a aba selecionada e prepara abas vizinhas uma por vez, se houver RAM disponível. A pré-carga faz conexões com esses sites, pode usar mais memória e dados e pode ser desativada. Os links que você abre com a rodinha começam a carregar em segundo plano em todos os modos.
+
+| Modo | Abas em segundo plano | Pré-carga ao restaurar |
+| --- | --- | --- |
+| Normal | Mantém as páginas carregadas | Até 4 abas |
+| Eco (padrão) | Suspende após 5 minutos sem descartar a página | Até 2 abas |
+| Ultra | Suspende após 1 minuto e pode descarregar após 15 minutos | 1 aba |
+
+Se você alterna entre páginas com formulários, prefira Eco ou Normal. O modo Ultra e o botão **Liberar agora** podem descartar edições não salvas.
+
 ## Privacidade
 
 Os perfis do Lume ficam no computador. A edição independente consulta o GitHub e a rede de distribuição de versões para verificar atualizações. Os ícones dos favoritos visíveis são solicitados diretamente aos sites. Cookies, cache e sessões de navegação são administrados pelo WebView2. Os arquivos de preferências, favoritos e cofre do Lume usam a proteção de dados da conta do Windows.
