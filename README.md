@@ -58,6 +58,14 @@ Clique com o botão direito num favorito da barra ou do painel para **Editar fav
 
 Use **Ctrl + Page Up** e **Ctrl + Page Down** para trocar de aba, **Ctrl + 9** para ir à última e **F6** ou **Ctrl + L** para editar o endereço.
 
+## Navegador padrão no Windows
+
+Na edição instalada pelo GitHub a partir da 0.4.8, o Lume pergunta ao iniciar se você quer usá-lo para abrir links. Clique em **Definir como padrão** e confirme em **Definir padrão** na página do Lume Browser no Windows. Se o Windows abrir a lista de **Aplicativos padrão**, escolha **Lume Browser**. Ao voltar, o Lume verifica se ficou responsável pelos links HTTP e HTTPS. [Como o Windows confirma a escolha](https://learn.microsoft.com/en-us/windows/apps/develop/windows-integration/default-apps-platform)
+
+**Agora não** dispensa o aviso até a próxima abertura. Em **Menu → Configurações**, você pode desativar **Perguntar ao abrir o Lume** ou usar **Navegador padrão** a qualquer momento.
+
+Ao abrir um link externo ou um arquivo local `.htm` ou `.html` com o Lume, ele usa uma nova aba na janela em uso. Arquivos locais ficam fora do histórico e da restauração de sessão.
+
 ## Proteção contra anúncios e rastreadores
 
 Na edição do GitHub a partir da 0.4.7, o **escudo** na barra de endereço mostra quantas requisições o Lume bloqueou na página atual. A proteção vem ativada e é gratuita. Se uma página não funcionar, desative **Proteger este site** e clique em **Recarregar site**. A exceção vale para o domínio exibido e fica salva no perfil. Salve suas edições antes de recarregar.
