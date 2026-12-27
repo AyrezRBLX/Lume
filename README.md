@@ -33,7 +33,7 @@ Termine downloads e salve formulários antes de escolher **Reiniciar e instalar*
 
 Na edição do GitHub a partir da 0.4.5, clique no campo de usuário, e-mail ou senha da página de login. O Lume mostra as contas salvas junto ao campo nos formulários compatíveis. Confira o endereço e clique na conta ou use **↑** e **↓** seguidos de **Enter**. **Esc** fecha a lista. Você confirma a entrada no site. Em logins com duas telas, escolha a conta novamente na segunda.
 
-A **chave ao lado da estrela** ou **Ctrl + Shift + L** abre as demais opções. Janelas auxiliares de login podem devolver o resultado à página que as abriu. Alguns provedores restringem o uso do WebView2.
+A **chave ao lado da estrela** ou **Ctrl + Shift + L** abre as demais opções. A janela de login exibe o ícone do Lume e a origem do site no título. Ela pode devolver o resultado à página que a abriu. Alguns provedores restringem o uso do WebView2.
 
 O seletor mostra apenas as contas salvas para o endereço HTTPS exato, incluindo subdomínio e porta. Para importar um CSV exportado por você, use **Ctrl + Shift + P → Abrir CSV**. Apague a cópia legível depois de conferir a importação. Quem já importou as senhas pode usar o mesmo cofre.
 
@@ -43,7 +43,20 @@ Nos sites compatíveis com **chaves de acesso**, siga a confirmação do disposi
 
 ## Favoritos e abas
 
+Arraste um favorito e solte na marca colorida. Para mover um item para fora da barra, segure-o sobre a seta **Mais favoritos** até a lista abrir. Aproxime o ponteiro de uma das extremidades da lista para rolar. **Esc** cancela o arraste. O Lume salva a nova ordem ao soltar.
+
+| Gesto | Resultado |
+| --- | --- |
+| Clique com a rodinha ou **Ctrl + clique** em um link, favorito, atalho ou item do histórico | Abre em uma aba em segundo plano |
+| Os mesmos gestos com **Shift** | Abrem e selecionam a nova aba |
+| Clique com a rodinha em uma aba | Fecha a aba |
+| Clique com a rodinha em **Recarregar** | Abre o endereço atual em outra aba |
+| Arraste uma aba | Muda a posição da aba |
+| Segure **Ctrl** ao soltar uma aba | Abre uma cópia do endereço na posição escolhida |
+
 Clique com o botão direito num favorito da barra ou do painel para **Editar favorito** ou **Excluir favorito**. A edição permite alterar o nome e o endereço. A seta **Mais favoritos** mostra apenas os que ficaram fora da barra. Para ver a lista completa, pressione **Ctrl + B**. Você pode clicar nas abas até o limite superior da janela.
+
+Use **Ctrl + Page Up** e **Ctrl + Page Down** para trocar de aba, **Ctrl + 9** para ir à última e **F6** ou **Ctrl + L** para editar o endereço.
 
 ## Privacidade
 
