@@ -31,13 +31,19 @@ Termine downloads e salve formulários antes de escolher **Reiniciar e instalar*
 
 ## Entrar com contas salvas
 
-Na edição do GitHub a partir da 0.4.4, abra a página de login e clique na **chave ao lado da estrela** ou pressione **Ctrl + Shift + L**. Confira o endereço e escolha uma conta. O Lume preenche os campos compatíveis e você confirma a entrada. Se o site pedir o usuário e a senha em telas separadas, escolha a conta novamente na segunda tela.
+Na edição do GitHub a partir da 0.4.5, clique no campo de usuário, e-mail ou senha da página de login. O Lume mostra as contas salvas junto ao campo nos formulários compatíveis. Confira o endereço e clique na conta ou use **↑** e **↓** seguidos de **Enter**. **Esc** fecha a lista. Você confirma a entrada no site. Em logins com duas telas, escolha a conta novamente na segunda.
+
+A **chave ao lado da estrela** ou **Ctrl + Shift + L** abre as demais opções. Janelas auxiliares de login podem devolver o resultado à página que as abriu. Alguns provedores restringem o uso do WebView2.
 
 O seletor mostra apenas as contas salvas para o endereço HTTPS exato, incluindo subdomínio e porta. Para importar um CSV exportado por você, use **Ctrl + Shift + P → Abrir CSV**. Apague a cópia legível depois de conferir a importação. Quem já importou as senhas pode usar o mesmo cofre.
 
 Quando o formulário oferece uma caixa compatível, o seletor permite marcar **Manter conectado**. Cada serviço determina a duração da sessão e quando exigir outra verificação.
 
 Nos sites compatíveis com **chaves de acesso**, siga a confirmação do dispositivo. O painel ajuda a localizar o campo ou botão do site e oferece acesso às configurações de chaves do Windows. O CSV não transfere passkeys ou sessões de outros navegadores.
+
+## Favoritos e abas
+
+Clique com o botão direito num favorito da barra ou do painel para **Editar favorito** ou **Excluir favorito**. A edição permite alterar o nome e o endereço. A seta **Mais favoritos** mostra apenas os que ficaram fora da barra. Para ver a lista completa, pressione **Ctrl + B**. Você pode clicar nas abas até o limite superior da janela.
 
 ## Privacidade
 
