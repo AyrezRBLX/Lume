@@ -25,7 +25,9 @@ O instalador independente ainda não tem um certificado Authenticode de editor v
 
 Com o Lume aberto, a busca automática consulta este repositório a cada dois minutos. Quando uma versão mais nova está disponível, o navegador baixa o pacote em segundo plano e valida a assinatura do manifesto e a integridade do arquivo.
 
-Clique em **Atualizar** e depois em **Reiniciar e instalar**. O Lume reabre os endereços das abas. Termine downloads e salve formulários antes de reiniciar. Use **Menu → Configurações → Atualizações** para verificar manualmente ou desativar a busca automática.
+Na versão 0.4.2 e nas seguintes, um ponto na seta para cima ao lado de **Minimizar** indica que há uma atualização pronta. Passe o mouse sobre o ícone para ver a versão e clique nele para abrir **Atualizações**. Nas versões 0.4.0 e 0.4.1, clique em **Atualizar**.
+
+Termine downloads e salve formulários antes de escolher **Reiniciar e instalar**. O Lume reabre os endereços das abas. Use **Menu → Configurações → Atualizações** para verificar manualmente ou desativar a busca automática.
 
 ## Privacidade
 
