@@ -100,6 +100,8 @@ Na edição do GitHub a partir da 0.4.7, o **escudo** na barra de endereço most
 
 O Lume filtra pedidos das páginas, aplica regras visuais compatíveis e bloqueia chamadas a alguns serviços de consulta de IP feitas por outros sites. Os contadores medem pedidos de rede, não elementos ocultos. O site visitado e os serviços permitidos ainda podem ver o IP da conexão. Alguns anúncios, inclusive os incorporados ao próprio vídeo, podem continuar aparecendo.
 
+Na **0.4.11**, o Lume filtra anúncios nos dados que o player do YouTube recebe ao abrir um vídeo ou trocar de vídeo na mesma aba. Se aparecer um anúncio, o Lume tenta usar **Pular anúncio** assim que o botão estiver disponível. Quando identifica um clipe publicitário curto e separado, pode avançá-lo até o fim. O contador do escudo continua mostrando apenas pedidos de rede bloqueados.
+
 Os filtros funcionam localmente e são atualizados com novas versões do navegador. O Lume usa [adblock-rust](https://github.com/brave/adblock-rust) e compila [EasyList e EasyPrivacy](https://easylist.to/) de The EasyList authors, sob [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). O instalador inclui as listas de origem e os avisos na pasta `Filtros`.
 
 ## Abas e memória
