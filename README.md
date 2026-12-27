@@ -29,6 +29,22 @@ Na versão 0.4.2 e nas seguintes, um ponto na seta para cima ao lado de **Minimi
 
 Termine downloads e salve formulários antes de escolher **Reiniciar e instalar**. O Lume reabre os endereços das abas. Use **Menu → Configurações → Atualizações** para verificar manualmente ou desativar a busca automática.
 
+## Google na nova aba
+
+Na edição do GitHub a partir da **0.4.13**, a nova aba normal mostra **Gmail**, **Imagens**, a grade de aplicativos e o botão da conta no canto superior direito. Clique no círculo para gerenciar sua conta, trocar de conta ou abrir as páginas de atividade e privacidade do Google. O login acontece no próprio Google.
+
+O botão começa com o **G**. Ao visitar o Google ou o Gmail, se a foto do perfil estiver disponível, o Lume tenta carregar uma miniatura do domínio de imagens do Google sem enviar cookies nessa solicitação. O Lume mantém essa miniatura em memória durante a sessão. A janela privativa não exibe esses atalhos.
+
+## Ler e anotar PDFs
+
+Use **Ctrl + O** ou **☰ → Abrir PDF** e escolha um arquivo local. No Explorador do Windows, também é possível usar **Abrir com → Lume Browser**. A instalação preserva o leitor padrão do sistema.
+
+- Use a barra do leitor para buscar, navegar pelas páginas, ajustar o zoom ou imprimir.
+- Use o marcador, a ferramenta de texto e o lápis para acrescentar anotações. Também é possível preencher formulários compatíveis.
+- Use **Salvar** ou **Ctrl + S** para baixar uma cópia com as alterações. Confira a cópia antes de fechar a aba. A ferramenta de texto adiciona conteúdo sobre a página e preserva o texto original.
+
+Para anotar um PDF da internet, baixe o arquivo e abra a cópia com **Ctrl + O**. O editor local usa [PDF.js da Mozilla](https://github.com/mozilla/pdf.js/releases/tag/v6.5.438), distribuído sob a licença Apache 2.0. O leitor funciona sem conexão e não envia o arquivo para um serviço de conversão.
+
 ## Entrar com contas salvas
 
 Na edição do GitHub a partir da 0.4.5, clique no campo de usuário, e-mail ou senha da página de login. O Lume mostra as contas salvas junto ao campo nos formulários compatíveis. Confira o endereço e clique na conta ou use **↑** e **↓** seguidos de **Enter**. **Esc** fecha a lista. Você confirma a entrada no site. Em logins com duas telas, escolha a conta novamente na segunda.
