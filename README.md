@@ -94,6 +94,16 @@ Na edição instalada pelo GitHub a partir da 0.4.8, o Lume pergunta ao iniciar 
 
 Ao abrir um link externo ou um arquivo local `.htm` ou `.html` com o Lume, ele usa uma nova aba na janela em uso. Arquivos locais ficam fora do histórico e da restauração de sessão.
 
+## Janela privativa
+
+Na edição do GitHub a partir da **0.4.12**, use **Ctrl + Shift + N** ou **☰ → Nova janela privativa**. O indicador roxo **Privativa** aparece junto aos controles da janela. Para iniciar diretamente nesse modo, use `Lume.exe --private`.
+
+Cada janela privativa inicia uma sessão separada no modo InPrivate do WebView2. Você pode entrar em outra conta sem sair da conta da janela normal. As abas da mesma janela compartilham cookies. Para abrir uma sessão independente, crie outra janela privativa.
+
+O Lume não grava o histórico ou a restauração dessas abas. Favoritos e ajustes feitos na janela privativa valem até ela ser fechada. O cofre de senhas, a importação de dados e as extensões ficam disponíveis na janela normal. A proteção contra anúncios vem ativada.
+
+Arquivos baixados ficam no computador. Os sites ainda podem ver seu endereço IP e identificar você se entrar em uma conta. A pasta temporária é removida no encerramento normal. Uma falha abrupta pode deixar arquivos temporários no disco.
+
 ## Proteção contra anúncios e rastreadores
 
 Na edição do GitHub a partir da 0.4.7, o **escudo** na barra de endereço mostra quantas requisições o Lume bloqueou na página atual. A proteção vem ativada e é gratuita. Se uma página não funcionar, desative **Proteger este site** e clique em **Recarregar site**. A exceção vale para o domínio exibido e fica salva no perfil. Salve suas edições antes de recarregar.
