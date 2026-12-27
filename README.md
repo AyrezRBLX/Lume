@@ -29,6 +29,16 @@ Na versão 0.4.2 e nas seguintes, um ponto na seta para cima ao lado de **Minimi
 
 Termine downloads e salve formulários antes de escolher **Reiniciar e instalar**. O Lume reabre os endereços das abas. Use **Menu → Configurações → Atualizações** para verificar manualmente ou desativar a busca automática.
 
+## Entrar com contas salvas
+
+Na edição do GitHub a partir da 0.4.4, abra a página de login e clique na **chave ao lado da estrela** ou pressione **Ctrl + Shift + L**. Confira o endereço e escolha uma conta. O Lume preenche os campos compatíveis e você confirma a entrada. Se o site pedir o usuário e a senha em telas separadas, escolha a conta novamente na segunda tela.
+
+O seletor mostra apenas as contas salvas para o endereço HTTPS exato, incluindo subdomínio e porta. Para importar um CSV exportado por você, use **Ctrl + Shift + P → Abrir CSV**. Apague a cópia legível depois de conferir a importação. Quem já importou as senhas pode usar o mesmo cofre.
+
+Quando o formulário oferece uma caixa compatível, o seletor permite marcar **Manter conectado**. Cada serviço determina a duração da sessão e quando exigir outra verificação.
+
+Nos sites compatíveis com **chaves de acesso**, siga a confirmação do dispositivo. O painel ajuda a localizar o campo ou botão do site e oferece acesso às configurações de chaves do Windows. O CSV não transfere passkeys ou sessões de outros navegadores.
+
 ## Privacidade
 
 Os perfis do Lume ficam no computador. A edição independente consulta o GitHub e a rede de distribuição de versões para verificar atualizações. Os ícones dos favoritos visíveis são solicitados diretamente aos sites. Cookies, cache e sessões de navegação são administrados pelo WebView2. Os arquivos de preferências, favoritos e cofre do Lume usam a proteção de dados da conta do Windows.
