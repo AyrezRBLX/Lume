@@ -96,6 +96,12 @@ Ao adicionar uma conta no Gmail, o Lume direciona a nova caixa de entrada para u
 
 No Gmail, o Lume mantém o bloqueio de requisições de rede e deixa a própria página controlar o layout. Se um site aparecer incompleto, use o escudo para testar a proteção apenas naquele domínio e recarregue a página.
 
+Na edição do GitHub a partir da **0.4.14**, o Lume agrupa atualizações da barra e gravações do histórico durante a navegação. O bloqueador continua ativo por padrão.
+
+## Retomada de páginas de login
+
+Ao reiniciar ou atualizar, o Lume evita reabrir páginas de login e verificação da Microsoft. O Partner Center fica fora do pré-carregamento em segundo plano. Se o Lume interromper um redirecionamento para verificação durante o pré-carregamento, selecione a aba para continuar. Os limites de envio de códigos continuam sob controle de cada serviço.
+
 ## Extensões
 
 Em **Menu → Extensões → Adicionar extensão**, escolha o arquivo `manifest.json` de uma extensão Chromium Manifest V3 já descompactada. Confira as permissões e os sites antes de autorizar. Extensões podem ler e alterar o conteúdo das páginas permitidas. Use somente fontes confiáveis.
