@@ -90,6 +90,14 @@ Pressione **F11** ou use o botão de tela cheia do vídeo. **Esc** sai da tela c
 
 **F12** abre ou fecha o inspetor na aba atual. O padrão é à direita. Em **Menu → Inspecionar**, escolha **Esquerda**, **Direita**, **Acima**, **Abaixo** ou **Separado**. O Lume lembra sua escolha. Você também pode destacar a janela pelo botão ↗ na barra do inspetor. Se o Windows impedir a fixação, o inspetor permanece em uma janela separada.
 
+## Downloads
+
+Na edição do GitHub a partir da **0.4.15**, escolha a pasta e o nome em **Salvar como**. O Lume sugere a última pasta usada na janela. Se você cancelar, a transferência será descartada.
+
+O painel abre abaixo da seta de downloads e mostra os dados recebidos e a velocidade. Quando o site informa o tamanho do arquivo, aparecem também a porcentagem e uma estimativa do tempo restante. Clique na seta ou pressione **Ctrl + J** em qualquer aba para voltar ao painel.
+
+Use os ícones para pausar, retomar, cancelar ou localizar o arquivo no Explorador. A lixeira limpa a lista de downloads finalizados e mantém os arquivos no computador. A lista do Lume vale apenas para a janela atual.
+
 ## Contas do Gmail
 
 Ao adicionar uma conta no Gmail, o Lume direciona a nova caixa de entrada para uma aba da janela em uso. As páginas de autenticação de terceiros podem usar uma janela auxiliar para devolver a resposta ao site. O Google pode solicitar uma nova verificação.
