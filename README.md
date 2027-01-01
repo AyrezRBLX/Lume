@@ -31,9 +31,13 @@ Termine downloads e salve formulários antes de escolher **Reiniciar e instalar*
 
 ## Motor experimental do Lume
 
-Na edição do GitHub a partir da **0.4.16**, abra **Menu → Configurações → Experimental** e ative **Motor próprio do Lume**. Uma aba com o ícone de laboratório mostra a demonstração. Digite um endereço ou siga um link. Para abrir outra, use **Ctrl + Shift + E**. Desativar a opção fecha as abas experimentais.
+Abra **Menu → Configurações → Experimental** e ative **Motor próprio do Lume**. Uma aba com o ícone de laboratório mostra a demonstração. Digite um endereço ou siga um link. Para abrir outra, use **Menu → Aba experimental** ou **Ctrl + Shift + E**. Desativar a opção fecha as abas experimentais.
 
-O protótipo em Rust interpreta HTML em UTF-8, uma parte do CSS embutido e imagens PNG da mesma origem. Use apenas páginas de teste confiáveis. Ele roda dentro do processo do Lume, sem o isolamento, as extensões ou o bloqueador das abas normais. Não executa JavaScript nem oferece login, formulários, cookies ou downloads. O histórico de navegação dessa aba fica na memória até você fechá-la.
+Use apenas sites confiáveis e contas de teste. A partir da **0.4.17**, o motor em Rust interpreta HTML em UTF-8, parte do CSS, imagens PNG da mesma origem e gráficos SVG simples. As páginas podem adaptar cores e espaçamento ao tema e à janela.
+
+- **JavaScript** — Em páginas HTTPS, o [Boa](https://github.com/boa-dev/boa) executa scripts simples da mesma origem em um processo temporário com limites de memória e tempo. O código pode alterar a página durante o carregamento. Eventos interativos, chamadas de rede por script e aplicações complexas ainda exigem uma aba normal.
+- **Login** — Em um formulário simples compatível, clique em **Entrar neste site**, confira o domínio e preencha os campos. Os dados são enviados por POST via HTTPS para a mesma origem. Os cookies ficam na memória, separados por aba. Fechar a aba ou mudar de origem encerra a sessão local. O cofre de senhas e as contas das abas normais ficam separados.
+- **Limites** — Páginas com políticas de segurança que o protótipo ainda não interpreta podem abrir sem scripts ou login. O motor não tem o isolamento completo, o bloqueador, as extensões e os downloads da navegação normal. Para contas pessoais, logins por outro provedor e sites interativos, use uma aba normal.
 
 **Ctrl + T** continua abrindo uma aba normal com WebView2. O botão **Abrir em aba normal** carrega o endereço na sessão normal quando você escolhe essa opção.
 
