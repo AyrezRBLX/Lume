@@ -29,6 +29,23 @@ Na versão 0.4.2 e nas seguintes, um ponto na seta para cima ao lado de **Minimi
 
 Termine downloads e salve formulários antes de escolher **Reiniciar e instalar**. O Lume reabre os endereços das abas. Use **Menu → Configurações → Atualizações** para verificar manualmente ou desativar a busca automática.
 
+## Motor experimental do Lume
+
+Na edição do GitHub a partir da **0.4.16**, abra **Menu → Configurações → Experimental** e ative **Motor próprio do Lume**. Uma aba com o ícone de laboratório mostra a demonstração. Digite um endereço ou siga um link. Para abrir outra, use **Ctrl + Shift + E**. Desativar a opção fecha as abas experimentais.
+
+O protótipo em Rust interpreta HTML em UTF-8, uma parte do CSS embutido e imagens PNG da mesma origem. Use apenas páginas de teste confiáveis. Ele roda dentro do processo do Lume, sem o isolamento, as extensões ou o bloqueador das abas normais. Não executa JavaScript nem oferece login, formulários, cookies ou downloads. O histórico de navegação dessa aba fica na memória até você fechá-la.
+
+**Ctrl + T** continua abrindo uma aba normal com WebView2. O botão **Abrir em aba normal** carrega o endereço na sessão normal quando você escolhe essa opção.
+
+## Sugerir e salvar senhas
+
+Na janela normal, preencha o e-mail ou usuário antes de clicar no campo de senha. A chave na barra de endereços ou **Ctrl + Shift + L** também abre as opções.
+
+- Para criar uma conta, escolha **Sugerir senha forte** com o campo de nova senha vazio. Confira o site e o usuário e clique em **Salvar e preencher**. O Lume gera 20 caracteres, salva o login e preenche a confirmação quando disponível. Confira se o site aceitou a senha antes de concluir o cadastro.
+- Para guardar uma senha que você digitou, escolha **Salvar login** antes de enviar o formulário. Confira o site e o usuário. O Lume pede confirmação para substituir uma senha existente. **Cancelar** mantém o cofre como estava.
+
+O recurso funciona em formulários HTTPS compatíveis na página principal, com envio POST para a mesma origem. O Lume lê o login a pedido, sem enviar o formulário. Ele protege o site, o identificador e a senha no arquivo local do cofre com [DPAPI do Windows](https://learn.microsoft.com/pt-br/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata). Quem tem acesso à sua sessão desbloqueada pode usar o cofre. O site pode ler os dados preenchidos. Verifique o endereço antes de continuar.
+
 ## Google na nova aba
 
 Na edição do GitHub a partir da **0.4.13**, a nova aba normal mostra **Gmail**, **Imagens**, a grade de aplicativos e o botão da conta no canto superior direito. Clique no círculo para gerenciar sua conta, trocar de conta ou abrir as páginas de atividade e privacidade do Google. O login acontece no próprio Google.
